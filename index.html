@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranadeep Roy | Web Developer &amp; Creative Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #f4f6f9;
+    }
+    header {
+      background: #111827;
+      color: #fff;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 { font-size: 1.6rem; }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #38bdf8; }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1.75rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    section h2 {
+      margin-bottom: 1rem;
+      color: #111827;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
+    .about-grid {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .about-grid img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+    }
+    .skills-list {
+      margin-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.5rem;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fafafa;
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body { padding: 1rem; }
+    .card-body h3 { margin-bottom: 0.4rem; color: #0f172a; }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    label { font-weight: bold; }
+    input, textarea {
+      width: 100%;
+      padding: 0.65rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    button {
+      width: fit-content;
+      padding: 0.7rem 1.5rem;
+      background: #0284c7;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background: #0369a1; }
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      background: #111827;
+      color: #cbd5e1;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <h1>Ranadeep Roy</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img
+          src="https://via.placeholder.com/160?text=Profile"
+          alt="Portrait photo of Ranadeep Roy"
+        />
+        <p>
+          Hi, I am <strong>Ranadeep Roy</strong>, a Diploma in Computer Science &amp; Engineering student
+          based in Bardhaman, West Bengal[cite: p13n-ltm]. I enjoy building responsive web applications,
+          managing real-world tech ventures, and combining creative photography with clean code.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS3 &amp; Tailwind CSS</li>
+        <li>JavaScript &amp; React</li>
+        <li>PHP &amp; MySQL</li>
+        <li>Photography &amp; Video Editing</li>
+        <li>Electrical Troubleshooting</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section (3 Cards) -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/400x220?text=Ultramarine+Photography"
+            alt="Preview screenshot of the Ultramarine Photography website"
+          />
+          <div class="card-body">
+            <h3>Ultramarine Photography</h3>
+            <p>
+              A responsive portfolio and booking website featuring package listings,
+              a lightbox gallery, and an admin panel.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/400x220?text=Sevacabs+App"
+            alt="Interface mockup for the Sevacabs and Seva Hero bike taxi platform"
+          />
+          <div class="card-body">
+            <h3>Sevacabs &amp; Seva Hero</h3>
+            <p>
+              A bike taxi startup platform and companion driver app interface built
+              with a clean yellow, black, and white brand theme.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/400x220?text=Online+Voting+System"
+            alt="Dashboard preview of the college online voting web application"
+          />
+          <div class="card-body">
+            <h3>College Voting System</h3>
+            <p>
+              An interactive, database-ready voting application with candidate cards,
+              selection states, and confirmation dialogs.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required />
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required />
+        </div>
+        <div>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Ranadeep Roy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
